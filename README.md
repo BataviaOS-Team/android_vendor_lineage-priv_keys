@@ -1,6 +1,6 @@
-# android_vendor_lineage-priv_keys
+# BataviaOS Signing Keys
 
-A cool template for signing LineageOS 20.0 > builds with `dev-keys`.
+A cool template for signing BataviaOS 17.0 > builds with `dev-keys`.
 
 ## Usage
 
@@ -25,7 +25,7 @@ You can generate a public key which can be used to verify the authenticity of yo
 2. Run this command:
 
 ```bash
-$ openssl rsa -in ~/.android-certs/releasekey.pem -RSAPublicKey_out -out lineageos_pubkey
+$ openssl rsa -in ~/.android-certs/releasekey.pem -RSAPublicKey_out -out bataviaos_pubkey
 ```
 
 3. Push the changes to your fork.
